@@ -274,7 +274,7 @@ export const MatchCentrePage: React.FC = () => {
       )}
 
       {/* Navigation Tabs */}
-      <div className="flex gap-1 overflow-x-auto rounded-xl border border-obsidian-700/80 bg-obsidian-900 p-1">
+      <div className="flex gap-1 overflow-x-auto rounded-xl border border-emerald-700/35 bg-[#050c09]/72 p-1 backdrop-blur-md">
         {tabs.map((t) => {
           const Icon = t.icon;
           const active = tab === t.key;

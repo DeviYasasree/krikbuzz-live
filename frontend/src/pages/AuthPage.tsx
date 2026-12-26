@@ -49,7 +49,7 @@ export const AuthPage: React.FC<{ mode: 'login' | 'signup' }> = ({ mode }) => {
 
   return (
     <main className="mx-auto flex min-h-[calc(100vh-64px)] max-w-5xl items-center px-4 py-10 sm:px-6">
-      <div className="grid w-full overflow-hidden rounded-2xl border border-emerald-800/70 bg-[#0a120f] shadow-2xl shadow-black/70 md:grid-cols-2">
+      <div className="grid w-full overflow-hidden rounded-2xl border border-emerald-700/45 bg-[#060f0c]/78 shadow-2xl shadow-black/75 backdrop-blur-md md:grid-cols-2">
         {/* Left Cricket Stadium Visual Panel */}
         <div className="relative hidden min-h-[460px] flex-col justify-end p-8 md:flex">
           <img

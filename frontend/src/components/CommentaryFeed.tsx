@@ -18,11 +18,11 @@ export const CommentaryFeed: React.FC<{ items: CommentaryItem[] }> = ({ items })
         <h3 className="text-sm font-semibold text-white">Ball-by-Ball Commentary</h3>
         <span className="text-[11px] text-slate-500">Latest {items.length} deliveries</span>
       </div>
-      <div className="divide-y divide-obsidian-700/50 max-h-[540px] overflow-y-auto">
+      <div className="divide-y divide-emerald-900/40 max-h-[540px] overflow-y-auto">
         {items.map((item) => (
           <div
             key={item.seq}
-            className="ball-enter flex items-start gap-3.5 px-4 py-3.5 transition-colors hover:bg-obsidian-900/60"
+            className="ball-enter flex items-start gap-3.5 px-4 py-3.5 transition-colors hover:bg-emerald-950/35"
           >
             <div className="flex w-12 shrink-0 flex-col items-center gap-1 pt-0.5">
               <span className="font-mono text-xs font-medium text-slate-400 tabular-nums">

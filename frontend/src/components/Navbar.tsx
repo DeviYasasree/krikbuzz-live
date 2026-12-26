@@ -18,7 +18,7 @@ export const Navbar: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-emerald-900/60 bg-[#060a08]/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-emerald-700/35 bg-[#040a08]/75 backdrop-blur-md">
       <div className="mx-auto flex h-15 max-w-7xl items-center justify-between px-4 py-2.5 sm:px-6">
         <div className="flex items-center gap-6">
           <Link to="/" className="flex items-center gap-2.5 group">

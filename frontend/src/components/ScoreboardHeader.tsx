@@ -26,19 +26,10 @@ export const ScoreboardHeader: React.FC<ScoreboardHeaderProps> = ({
   const legalInCurrentOver = scoreboard.balls_in_current_over || 0;
 
   return (
-    <section className="relative overflow-hidden rounded-2xl border border-emerald-800/70 shadow-2xl shadow-black/60">
-      {/* Subtle Stadium Backdrop */}
-      <img
-        src="/images/hero-stadium.jpg"
-        alt=""
-        aria-hidden="true"
-        className="absolute inset-0 h-full w-full object-cover object-center opacity-35"
-      />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#060a08]/95 via-[#07110d]/90 to-[#060a08]/92" />
-
+    <section className="broadcast-overlay relative overflow-hidden rounded-2xl">
       <div className="relative">
         {/* Top Broadcast Meta Strip */}
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-800/50 bg-black/35 px-4 py-2.5 backdrop-blur-sm sm:px-6">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-700/35 bg-black/30 px-4 py-2.5 sm:px-6">
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-300">
             <span className="inline-flex items-center gap-1.5 rounded bg-red-600/20 px-2 py-0.5 font-bold uppercase tracking-wider text-red-400 ring-1 ring-inset ring-red-500/30">
               <span className="h-1.5 w-1.5 rounded-full bg-red-500 live-dot" />
