@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #070a0e;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #212b3b transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.broadcast-card {
+  background-color: #0c1017;
+  border: 1px solid #1b2433;
+  border-radius: 0.75rem;
+}
+
+.broadcast-card-elevated {
+  background-color: #111722;
+  border: 1px solid #212b3b;
+  border-radius: 0.75rem;
+}
+
+@keyframes subtlePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.live-dot {
+  animation: subtlePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes slideInBall {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ball-enter {
+  animation: slideInBall 220ms ease-out;
+}
