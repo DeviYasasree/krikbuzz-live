@@ -66,30 +66,43 @@ export const ProfilePage: React.FC = () => {
 
   return (
     <main className="mx-auto max-w-5xl space-y-6 px-4 py-8 sm:px-6">
-      <div className="broadcast-card flex flex-wrap items-center justify-between gap-4 p-6">
-        <div className="flex items-center gap-4">
-          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-pitch-500/15 text-lg font-bold text-pitch-400 ring-1 ring-pitch-500/35">
-            {user.name.slice(0, 1).toUpperCase()}
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h1 className="font-display text-xl font-bold text-white">{user.name}</h1>
-              {user.role === 'admin' && (
-                <span className="inline-flex items-center gap-1 rounded bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-300">
-                  <Shield className="h-3 w-3" />
-                  Admin
-                </span>
-              )}
+      <div className="relative overflow-hidden rounded-2xl border border-emerald-800/70 p-6 shadow-xl">
+        <img
+          src="/images/hero-stadium.jpg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-30"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#060a08]/95 via-[#07110d]/85 to-[#060a08]/90" />
+        <div className="relative flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-4">
+            <div className="h-14 w-14 overflow-hidden rounded-2xl bg-white p-1 ring-2 ring-amber-400/50 shadow-lg">
+              <img
+                src="/images/trophy.jpg"
+                alt="Fan trophy emblem"
+                className="h-full w-full object-contain"
+              />
             </div>
-            <p className="text-xs text-slate-400">{user.email}</p>
+            <div>
+              <div className="flex items-center gap-2">
+                <h1 className="font-display text-xl font-bold text-white">{user.name}</h1>
+                {user.role === 'admin' && (
+                  <span className="inline-flex items-center gap-1 rounded bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold uppercase text-amber-300">
+                    <Shield className="h-3 w-3" />
+                    Admin
+                  </span>
+                )}
+              </div>
+              <p className="text-xs text-slate-300">{user.email}</p>
+            </div>
           </div>
+          <Link
+            to="/match/demo"
+            className="rounded-xl bg-gradient-to-r from-emerald-600 to-pitch-500 px-4 py-2 text-xs font-bold text-white shadow hover:from-emerald-500 hover:to-pitch-400"
+          >
+            Back to Match Centre
+          </Link>
         </div>
-        <Link
-          to="/match/demo"
-          className="rounded-lg bg-pitch-600 px-4 py-2 text-xs font-semibold text-white hover:bg-pitch-500"
-        >
-          Back to Match Centre
-        </Link>
       </div>
 
       {error && (

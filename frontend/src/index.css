@@ -4,14 +4,27 @@
 
 @layer base {
   html {
-    background-color: #070a0e;
+    background-color: #060a08;
     color: #f1f5f9;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
   }
 
+  body {
+    background-image:
+      radial-gradient(ellipse 80% 40% at 50% -10%, rgba(16, 185, 129, 0.08), transparent 65%),
+      repeating-linear-gradient(
+        90deg,
+        rgba(16, 185, 129, 0.015) 0px,
+        rgba(16, 185, 129, 0.015) 48px,
+        transparent 48px,
+        transparent 96px
+      );
+    background-attachment: fixed;
+  }
+
   * {
     scrollbar-width: thin;
-    scrollbar-color: #212b3b transparent;
+    scrollbar-color: #1f3328 transparent;
   }
 }
 
@@ -20,15 +33,27 @@
 }
 
 .broadcast-card {
-  background-color: #0c1017;
-  border: 1px solid #1b2433;
-  border-radius: 0.75rem;
+  background-color: rgba(10, 16, 14, 0.92);
+  border: 1px solid rgba(34, 62, 48, 0.72);
+  border-radius: 0.875rem;
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.85);
 }
 
 .broadcast-card-elevated {
-  background-color: #111722;
-  border: 1px solid #212b3b;
-  border-radius: 0.75rem;
+  background-color: rgba(13, 21, 18, 0.95);
+  border: 1px solid rgba(42, 77, 59, 0.82);
+  border-radius: 1rem;
+  box-shadow: 0 16px 40px -20px rgba(0, 0, 0, 0.9);
+}
+
+.turf-stripes {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(16, 185, 129, 0.06) 0px,
+    rgba(16, 185, 129, 0.06) 36px,
+    rgba(6, 78, 59, 0.02) 36px,
+    rgba(6, 78, 59, 0.02) 72px
+  );
 }
 
 @keyframes subtlePulse {

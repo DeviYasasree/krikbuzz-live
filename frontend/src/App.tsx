@@ -11,7 +11,7 @@ export const App: React.FC = () => {
   return (
     <AuthProvider>
       <BrowserRouter>
-        <div className="min-h-screen bg-obsidian-950 text-slate-100">
+        <div className="min-h-screen text-slate-100">
           <Navbar />
           <Routes>
             <Route path="/" element={<LandingPage />} />
