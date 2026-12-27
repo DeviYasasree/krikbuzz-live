@@ -3,14 +3,13 @@
 @tailwind utilities;
 
 @layer base {
-  html {
-    background-color: #040807;
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: transparent;
     color: #f1f5f9;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  }
-
-  body {
-    background-color: transparent;
   }
 
   * {
@@ -19,48 +18,74 @@
   }
 }
 
+/* Global full-viewport cricket stadium backdrop (never uses negative z-index!) */
+.stadium-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #06120c;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(4, 10, 12, 0.42) 0%,
+      rgba(5, 16, 11, 0.24) 48%,
+      rgba(4, 11, 8, 0.50) 100%
+    ),
+    radial-gradient(
+      ellipse 85% 60% at 50% 62%,
+      rgba(16, 185, 129, 0.06) 0%,
+      rgba(3, 8, 6, 0.28) 100%
+    ),
+    url('/images/stadium-night-bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle dark translucent glass over the global cricket stadium background */
+/* Dark translucent glass cards so stadium remains clearly visible around & behind */
 .broadcast-card {
-  background-color: rgba(6, 13, 10, 0.72);
+  background-color: rgba(6, 14, 10, 0.78);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(52, 118, 86, 0.42);
+  border: 1px solid rgba(52, 140, 98, 0.48);
   border-radius: 0.875rem;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.04),
-    0 12px 32px -18px rgba(0, 0, 0, 0.88);
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 12px 32px -18px rgba(0, 0, 0, 0.9);
 }
 
 .broadcast-card-elevated {
-  background-color: rgba(7, 15, 12, 0.78);
+  background-color: rgba(7, 16, 12, 0.82);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(64, 140, 101, 0.48);
-  border-top-color: rgba(245, 158, 11, 0.32);
+  border: 1px solid rgba(64, 150, 108, 0.52);
+  border-top-color: rgba(245, 158, 11, 0.36);
   border-radius: 1rem;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.05),
-    0 18px 44px -20px rgba(0, 0, 0, 0.92);
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 18px 44px -20px rgba(0, 0, 0, 0.94);
 }
 
 .broadcast-overlay {
   background: linear-gradient(
     135deg,
-    rgba(5, 12, 9, 0.84) 0%,
-    rgba(7, 18, 13, 0.76) 55%,
-    rgba(5, 11, 8, 0.86) 100%
+    rgba(5, 13, 9, 0.84) 0%,
+    rgba(7, 20, 14, 0.76) 55%,
+    rgba(5, 12, 9, 0.86) 100%
   );
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(52, 140, 98, 0.48);
-  border-top: 1px solid rgba(245, 158, 11, 0.38);
+  border: 1px solid rgba(52, 148, 102, 0.52);
+  border-top: 1px solid rgba(245, 158, 11, 0.42);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.06),
-    0 20px 48px -22px rgba(0, 0, 0, 0.92);
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 20px 48px -22px rgba(0, 0, 0, 0.94);
 }
 
 .turf-stripes {
